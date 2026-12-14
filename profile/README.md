@@ -68,20 +68,21 @@ system.
 - A walk-up box office taking cash, card and comps
 - Door staff sign in with a PIN and cannot reach the rest of the account
 
-## Audience CRM
+## Audience management
 
 - Every registration and every purchase becomes a contact, with no import
 - Contacts belong to the organization, not to the event, so they accumulate across
   every event the organization runs
 - Segments from purchase history, tags, personas, geography and program, counted
-  before you send (Janix Portfolio and Enterprise)
+  before you send (Janix Portfolio and Enterprise, or Janix Series with Janix
+  Marketing)
 - Full CSV export on every plan
 - Contact enrichment on Janix Portfolio and Enterprise
 
 ## Marketing
 
-- Email campaigns to your audience, on Janix Portfolio and Enterprise, with real
-  open, click and bounce data
+- Email campaigns to your audience, on Janix Portfolio and Enterprise, or Janix
+  Series with Janix Marketing, with real open, click and bounce data
 - The audience count before a send, computed by the same builder as the send itself
 - You approve every send
 - Janix Marketing: personas built from your own audience, a version of each email
@@ -105,14 +106,15 @@ Organizations whose audience matters long after the doors close.
 
 | Plan | Price | For |
 |---|---|---|
-| **Janix Event** | From $2,950 | One event, one time, priced by registrations |
-| **Janix Series** | From $9,000 a year | The yearly plan: the first three programs included, programs added through the year, event site templates on your own domain, one audience record and reporting with trends across years |
-| **Janix Portfolio** | From $30,000 a year | Unlimited programs, email campaigns, Janix Expo Meetings and attendee networking on the flagship program, Janix Marketing, and a custom, fully branded conference website |
-| **Janix Enterprise** | Priced on your organization | SSO and enterprise controls, roles and permissions, sub-organizations and migration |
+| **Janix Event** | From $2,950 | One event, start to finish, at any size. One per organization a year |
+| **Janix Series** | From $9,000 a year | The yearly plan: unlimited programs at any size, event site templates on your own domain, one audience record across every program and year, and reporting with trends across years |
+| **Janix Portfolio** | From $30,000 a year | Unlimited programs. Everything in Janix Series, plus one Janix Mobile app for all of your programs (up to 2,500 attendees a program), Janix Expo Floor with no limit on exhibitors, Janix Marketing with email campaigns, and a custom, fully branded conference website |
+| **Janix Enterprise** | Priced on your organization | Everything in Janix Portfolio, plus SSO and enterprise controls, roles and permissions, sub-organizations and migration |
 
 | Add-on | Price | For |
 |---|---|---|
-| **Janix Expo** | From $2,500 an expo event | The exhibitor floor: booth sales, lead retrieval and one-on-one meetings with attendees |
+| **Janix Mobile** | From $4,000 a program | The attendee app: your own branded app, with the schedule and attendee networking, on the web too for anyone who will not download it |
+| **Janix Expo** | From $2,500 an expo event | The exhibitor floor: booth sales, the exhibitor portal and checkout. Lead retrieval and one-on-one meetings are added to it |
 | **Janix Marketing** | From $9,000 a year | Grow attendance from the audience you already have |
 
 The Janix Event price counts toward Janix Series within 12 months. No percentage
